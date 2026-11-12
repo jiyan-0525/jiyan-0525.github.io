@@ -106,14 +106,13 @@ export const de: Cv = {
       org: 'Nanjing-Universität · von der KMK anerkannt',
       bullets: [
         'Personalwirtschaft',
-        'Teilzeitstudium (Abend- & Wochenendunterricht) neben dem Vollzeit-Job',
       ],
     },
     {
       title: 'College – Personalwirtschaft',
-      date: '09/2009 – 06/2012',
+      date: '06/2008 – 06/2012',
       org: 'Pädagogische Universität Nanjing (Nanjing Normal University) · China',
-      bullets: ['Teilzeitstudium (Abend- & Wochenendunterricht) neben dem Vollzeit-Job'],
+      bullets: ['Personalwirtschaft'],
     },
   ],
   stack: [

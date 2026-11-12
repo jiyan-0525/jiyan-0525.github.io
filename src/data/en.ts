@@ -106,14 +106,13 @@ export const en: Cv = {
       org: 'Nanjing University · recognised by the KMK',
       bullets: [
         'Human resource management',
-        'Part-time studies (evening & weekend classes) alongside a full-time job',
       ],
     },
     {
       title: 'College – Human Resource Management',
-      date: '09/2009 – 06/2012',
+      date: '06/2008 – 06/2012',
       org: 'Nanjing Normal University · China',
-      bullets: ['Part-time studies (evening & weekend classes) alongside a full-time job'],
+      bullets: ['Human resource management'],
     },
   ],
   stack: [
