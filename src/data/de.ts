@@ -103,7 +103,7 @@ export const de: Cv = {
     {
       title: 'Bachelor of Management (B.A. Management)',
       date: '09/2016 – 12/2018',
-      org: 'Nanjing-Universität · von der KMK anerkannt',
+      org: 'Nanjing-Universität · von der ZAB anerkannt',
       bullets: [
         'Personalwirtschaft',
       ],
