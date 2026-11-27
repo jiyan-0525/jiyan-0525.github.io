@@ -5,7 +5,7 @@ export const en: Cv = {
   title: 'Jiyan Wang – Curriculum Vitae',
   nameFirst: 'Jiyan',
   nameLast: 'Wang',
-  role: 'Junior Full Stack AI Engineer · 42 Heilbronn',
+  role: 'Junior Full Stack & DevOps Engineer · AI · 42 Heilbronn',
   github: 'github.com/jiyan-0525',
   linkedin: 'linkedin.com/in/jiyan-wang-7a69b229a',
   contacts: [
