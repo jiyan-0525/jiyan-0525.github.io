@@ -63,7 +63,7 @@ export const en: Cv = {
     {
       title: 'AI Engineering',
       date: '09/2026 – 10/2026',
-      org: 'Arkadia Heilbronn · Full-time course · Heilbronn, Germany',
+      org: 'Arkadia Heilbronn · Full-time · Heilbronn, Germany',
       bullets: [
         'Orchestrating multi-agent systems with Pydantic AI and local LLM fallback',
       ],
@@ -71,7 +71,7 @@ export const en: Cv = {
     {
       title: '42 Heilbronn',
       date: '06/2025 – present',
-      org: 'Peer-to-peer programming school',
+      org: 'Peer-to-peer programming school · Full-time',
       bullets: [
         'Project-based learning: C, C++, Linux, networking, algorithms',
         'Daily Git work on GitHub, self-directed & collaborative',
@@ -80,18 +80,19 @@ export const en: Cv = {
     {
       title: 'IT Skills Trainee',
       date: '09/2024 – 02/2025',
-      org: 'Education Future, Heilbronn · DEKRA certified',
+      org: 'Education Future, Heilbronn · DEKRA certified · Full-time',
       bullets: [
         'Python, HTML/CSS, SQL · computers and components',
         'IT industry and agile working',
       ],
     },
     {
-      title: 'SAP S/4HANA – Sales & Distribution',
+      title: 'Sales Assistant',
       date: '09/2023 – 02/2024',
-      org: 'alfatraining, Heilbronn · certified UC_SD_S42022',
+      org: 'alfatraining, Heilbronn · SAP S/4HANA certified UC_SD_S42022 · Full-time',
       bullets: [
-        'Sales processes, procurement & delivery; additional qualification in materials management (MM)',
+        'Sales processes, procurement & delivery',
+        'Additional qualification in materials management (MM)',
       ],
     },
     {
@@ -119,7 +120,7 @@ export const en: Cv = {
     { label: 'DevOps', value: 'Linux, Docker, Git, GitHub Actions, DigitalOcean' },
     { label: 'AI/LLM', value: 'Pydantic AI, LLM API Integration, Local Fallback' },
     { label: 'Frontend', value: 'React, TypeScript, HTML, CSS' },
-    { label: 'Languages', value: 'Python, C, C++, SQL, Bash' },
+    { label: 'Languages', value: 'Python, Go, C, C++, SQL, Bash' },
     { label: 'Backend', value: 'FastAPI, Uvicorn, Pydantic' },
     { label: 'Databases', value: 'SQLite, MariaDB' },
   ],

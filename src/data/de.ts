@@ -63,7 +63,7 @@ export const de: Cv = {
     {
       title: 'AI Engineering',
       date: '09/2026 – 10/2026',
-      org: 'Arkadia Heilbronn · Vollzeitkurs · Heilbronn, Deutschland',
+      org: 'Arkadia Heilbronn · Vollzeit',
       bullets: [
         'Orchestrierung von Multi-Agent-Systemen mit Pydantic AI sowie lokalem LLM-Fallback',
       ],
@@ -71,7 +71,7 @@ export const de: Cv = {
     {
       title: '42 Heilbronn',
       date: '06/2025 – heute',
-      org: 'Peer-to-Peer-Programmierungsschule',
+      org: 'Peer-to-Peer-Programmierungsschule · Vollzeit',
       bullets: [
         'Projektbasiertes Lernen: C, C++, Linux, Netzwerk, Algorithmen',
         'Tägliche Git-Arbeit auf GitHub, selbstgesteuert & kollaborativ',
@@ -80,18 +80,19 @@ export const de: Cv = {
     {
       title: 'IT-Kenntnisse-Trainee',
       date: '09/2024 – 02/2025',
-      org: 'Education Future, Heilbronn · DEKRA-zertifiziert',
+      org: 'Education Future, Heilbronn · DEKRA-zertifiziert · Vollzeit',
       bullets: [
         'Python, HTML/CSS, SQL · Computer und Bauteile',
         'IT-Branche und agiles Arbeiten',
       ],
     },
     {
-      title: 'SAP S/4HANA – Vertrieb & Versand',
+      title: 'Vertriebsassistentin',
       date: '09/2023 – 02/2024',
-      org: 'alfatraining, Heilbronn · zertifiziert UC_SD_S42022',
+      org: 'alfatraining, Heilbronn · SAP S/4HANA zertifiziert UC_SD_S42022 · Vollzeit',
       bullets: [
-        'Verkaufsprozesse, Beschaffung & Lieferung; Zusatzqualifizierung in der Materialwirtschaft (MM)',
+        'Verkaufsprozesse, Beschaffung & Lieferung',
+        'Zusatzqualifizierung in der Materialwirtschaft (MM)',
       ],
     },
     {
@@ -119,7 +120,7 @@ export const de: Cv = {
     { label: 'DevOps', value: 'Linux, Docker, Git, GitHub Actions, DigitalOcean' },
     { label: 'AI/LLM', value: 'Pydantic AI, LLM-API-Integration, Lokaler Fallback' },
     { label: 'Frontend', value: 'React, TypeScript, HTML, CSS' },
-    { label: 'Sprachen', value: 'Python, C, C++, SQL, Bash' },
+    { label: 'Sprachen', value: 'Python, Go, C, C++, SQL, Bash' },
     { label: 'Backend', value: 'FastAPI, Uvicorn, Pydantic' },
     { label: 'Datenbanken', value: 'SQLite, MariaDB' },
   ],
@@ -154,6 +155,6 @@ export const de: Cv = {
     { name: 'Deutsch', level: 'C1-Kurs', note: 'Beruflich' },
     { name: 'Englisch', level: 'B2' },
   ],
-  hobbies: { label: 'Hobbys', value: 'Reisen, Kochen, Yoga, Skifahren' },
+  hobbies: { label: 'Hobbys', value: 'Reisen, Kochen, Joggen und Skifahren' },
   footer: { name: 'Jiyan Wang · Heilbronn, Deutschland', updated: 'Stand: Oktober 2026' },
 };
