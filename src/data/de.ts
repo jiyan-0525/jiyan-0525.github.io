@@ -5,7 +5,7 @@ export const de: Cv = {
   title: 'Jiyan Wang – Lebenslauf',
   nameFirst: 'Jiyan',
   nameLast: 'Wang',
-  role: 'Junior Full Stack & DevOps Engineer · AI · 42 Heilbronn',
+  role: 'Junior Full-Stack AI Engineer · 42 Heilbronn',
   github: 'github.com/jiyan-0525',
   linkedin: 'linkedin.com/in/jiyan-wang-7a69b229a',
   contacts: [
@@ -14,10 +14,10 @@ export const de: Cv = {
     { icon: '⌂', text: 'Feurerstraße, Heilbronn, Deutschland' },
   ],
   profile:
-    'Full-Stack-AI-Entwicklerin mit praxisorientierter Erfahrung in Backend- und Frontend-Entwicklung, Containerisierung und Cloud Deployment. ' +
+    'Junior Full-Stack AI Engineer mit praxisorientierter Erfahrung in AI-/LLM-Integration, Backend- und Frontend-Entwicklung, Containerisierung und Cloud Deployment. ' +
     'Seit 06/2025 entwickle ich an der 42 Heilbronn Softwareprojekte mit C/C++, Linux, Netzwerken und Git. ' +
-    'Ergänzend habe ich Python-/FastAPI-Services mit Pydantic, SQLite und Docker sowie React-/TypeScript-Frontends umgesetzt ' +
-    'und einen AI-Agenten auf einer DigitalOcean Droplet bereitgestellt.',
+    'Ergänzend habe ich Python-/FastAPI-Services mit Pydantic AI, SQLite und Docker sowie React-/TypeScript-Frontends umgesetzt ' +
+    'und einen AI-Agenten auf einem DigitalOcean-Droplet bereitgestellt.',
   tabs: [
     { id: 'overview', label: 'Übersicht' },
     { id: 'experience', label: 'Berufserfahrung' },
